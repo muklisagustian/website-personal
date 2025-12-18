@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angkringan Kito - Semua Menu</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    
+    <style>
+        /* Variabel Warna Dasar (Dikutip dari kode sebelumnya) */
+        :root {
+            --primary-color: #2a6fdb;
+            --text-color-dark: #333;
+            --text-color-light: #fff;
+            --background-light: #fefcf1;
+            --background-dark: #4b4b4b;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Reset dan Dasar */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--background-light);
+            color: var(--text-color-dark);
+        }
+
+        /* NAVBAR SAMA DENGAN KODE KANAN */
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%;
+    background-color: var(--text-color-light);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo-text {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--text-color-dark);
+}
+
+/* pembungkus links + tombol */
+.nav-group {
+    display: flex;
+    align-items: center;
+}
+
+/* link menu */
+.nav-links {
+    display: flex;
+    align-items: center;
+    margin-right: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-color-dark);
+    font-size: 16px;
+    padding: 0 15px;
+}
+
+.nav-links a:hover {
+    color: var(--primary-color);
+}
+
+/* tombol login / register */
+.auth-buttons button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 10px;
+    font-weight: bold;
+}
+
+.login-btn {
+    background-color: var(--primary-color);
+    color: var(--text-color-light);
+}
+
+.register-btn {
+    background-color: var(--text-color-light);
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+}
+
+        /* --- KONTEN MENU BARU (Semua Menu) --- */
+        .full-menu-section {
+            padding: 40px 5%;
+            text-align: center;
+            background-color: var(--background-light);
+        }
+        .menu-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px; /* Jarak antar item disesuaikan agar lebih padat */
+            margin-top: 20px;
+        }
+        .menu-item {
+            background-color: var(--text-color-light);
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            padding: 15px;
+            width: 190px; /* Lebar item sedikit dipersempit agar muat 4 per baris */
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            box-sizing: border-box;
+            /* Tinggi kartu di screenshot terlihat lebih proporsional */
+            height: 300px; 
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .menu-item img {
+            width: 100%;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 4px;
+            margin-bottom: 10px;
+        }
+        .menu-details {
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+            justify-content: flex-end;
+        }
+        .menu-details h3 {
+            margin: 5px 0;
+            font-size: 16px;
+        }
+        .menu-details p {
+            margin: 5px 0 10px 0;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+        .tambahkan-btn {
+            background-color: var(--primary-color);
+            color: var(--text-color-light);
+            padding: 8px 20px;
+            border: none;
+            border-radius: 5px; /* Tombol di screenshot ini terlihat lebih persegi */
+            cursor: pointer;
+            font-weight: bold;
+            width: 100%; /* Penuh di dalam kartu */
+        }
+        
+        /* --- FOOTER (Sama seperti sebelumnya) --- */
+        .footer {
+            background-color: var(--background-dark);
+            color: #ccc;
+            padding: 40px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap; 
+        }
+        .footer-col {
+            width: 30%;
+            margin-bottom: 20px;
+        }
+        .footer-col h4 {
+            color: var(--text-color-light);
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+        .social-media {
+            display: flex;
+            align-items: center;
+            margin-top: 10px;
+            font-size: 20px;
+        }
+        .social-media a {
+            color: #ccc;
+            margin-right: 15px;
+            font-size: 20px;
+        }
+        .whatsapp-button {
+            background-color: #25D366; 
+            color: var(--text-color-light);
+            padding: 10px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            margin-top: 10px;
+            font-weight: bold;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .whatsapp-button i {
+            margin-right: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header-top">
+        <div class="logo-text">Angkringan Kito</div>
+        <nav class="nav-links">
+            <a href="home.html">Home</a>
+            <a href="semua-menu.html">Semua menu</a>
+             <a href="contact service.html">contact & service</a>
+        </nav>
+        <div class="cart-icon">
+            <i class="fas fa-shopping-cart"></i> <span id="cart-count">0</span>
+        
+        <script>
+    // Cek apakah user sudah login (disimpan di localStorage)
+    const isLoggedIn = localStorage.getItem("isLoggedIn");
+
+    const authButtons = document.querySelector(".auth-buttons");
+
+    // Jika user sudah login, sembunyikan login & register
+    if (isLoggedIn === "true") {
+        authButtons.style.display = "none";
+    }
+</script>
+
+    </header>
+
+    <section class="full-menu-section">
+        <h2>Semua Menu Kami</h2>
+        <p>Angkringan Kito Menyajikan Berbagai Pilihan Makanan dan Minuman Terbaik.</p>
+        
+        <div class="menu-grid">
+            <div class="menu-item">
+                <img src="nasi goreng.png" alt="nasi goreng">
+                <div class="menu-details">
+                    <h3>nasi goreng</h3>
+                    <p>Rp.15.000</p>
+                    <button class="tambahkan-btn">Tambahkan</button>
+                </div>
+            </div>
+            <div class="menu-item">
+                <img src="sosis panjang.png" alt="sosis panjang">
+                <div class="menu-details">
+                    <h3>sosis panjang</h3>
+                    <p>Rp.8.000</p>
+                    <button class="tambahkan-btn">Tambahkan</button>
+                </div>
+            </div>
+            <div class="menu-item">
+                <img src="nasi bakar.png" alt="nasi bakar">
+                <div class="menu-details">
+                    <h3>nasi bakar</h3>
+                    <p>Rp.13.000</p>
+                    <button class="tambahkan-btn">Tambahkan</button>
+                </div>
+            </div>
+            <div class="menu-item">
+                <img src="chocolatos.png" alt="chocolatos">
+                <div class="menu-details">
+                    <h3>chocolatos</h3>
+                    <p>Rp.6.000</p>
+                    <button class="tambahkan-btn">Tambahkan</button>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <img src="teh tarik.png" alt="teh tarik">
+                <div class="menu-details">
+                    <h3>teh tarik</h3>
+                    <p>Rp.6.000</p>
+                    <button class="tambahkan-btn">Tambahkan</button>
+                </div>
+            </div>
+            <div class="menu-item">
+                <img src="bakso bakar.png" alt="bakso bakar">
+                <div class="menu-details">
+                    <h3>bakso bakar</h3>
+                    <p>Rp.10.000</p>
+                    <button class="tambahkan-btn">Tambahkan</button>
+                </div>
+            </div>
+            <div class="menu-item">
+                <img src="kuku bima.png" alt="kukubima+susu">
+                <div class="menu-details">
+                    <h3>kukubima+susu</h3>
+                    <p>Rp.15.000</p>
+                    <button class="tambahkan-btn">Tambahkan</button>
+                </div>
+            </div>
+            <div class="menu-item">
+                <img src="milo.png" alt="Milo">
+                <div class="menu-details">
+                    <h3>Milo</h3>
+                    <p>Rp.6.000</p>
+                    <button class="tambahkan-btn">Tambahkan</button>
+                </div>
+            </div>
+            
+            <div class="menu-item">
+                <img src="indome.png" alt="indomie goreng + telur">
+                <div class="menu-details">
+                    <h3>indomie goreng + telur</h3>
+                    <p>Rp.15.000</p>
+                    <button class="tambahkan-btn">Tambahkan</button>
+                </div>
+            </div>
+            <div class="menu-item">
+                <img src="sosi bintang.png" alt="sosis bintang">
+                <div class="menu-details">
+                    <h3>sosis bintang</h3>
+                    <p>Rp.8.000</p>
+                    <button class="tambahkan-btn">Tambahkan</button>
+                </div>
+            </div>
+            <div class="menu-item">
+                <img src="jahe.png" alt="jahe">
+                <div class="menu-details">
+                    <h3>jahe</h3>
+                    <p>Rp.10.000</p>
+                    <button class="tambahkan-btn">Tambahkan</button>
+                </div>
+            </div>
+            <div class="menu-item">
+                <img src="teh manis.png" alt="teh manis">
+                <div class="menu-details">
+                    <h3>teh manis</h3>
+                    <p>Rp.5.000</p>
+                    <button class="tambahkan-btn">Tambahkan</button>
+                </div>
+            </div>
+            
+            <div class="menu-item">
+                <img src="sate urat.png" alt="Sate urat">
+                <div class="menu-details">
+                    <h3>Sate urat</h3>
+                    <p>Rp.10.000</p>
+                    <button class="tambahkan-btn">Tambahkan</button>
+                </div>
+            </div>
+            <div class="menu-item">
+                <img src="kopi jos.png" alt="Kopi jos">
+                <div class="menu-details">
+                    <h3>Kopi jos</h3>
+                    <p>Rp.8.000</p>
+                    <button class="tambahkan-btn">Tambahkan</button>
+                </div>
+            </div>
+            <div class="menu-item">
+                <img src="sate usus .png" alt="Sate usus">
+                <div class="menu-details">
+                    <h3>Sate usus</h3>
+                    <p>Rp.9.000</p>
+                    <button class="tambahkan-btn">Tambahkan</button>
+                </div>
+            </div>
+            <div class="menu-item">
+                <img src="pisang keju.png" alt="pisang keju+cokelat">
+                <div class="menu-details">
+                    <h3>pisang keju+cokelat</h3>
+                    <p>Rp.20.000</p>
+                    <button class="tambahkan-btn">Tambahkan</button>
+                </div>
+            </div>
+
+    </section>
+
+    <footer class="footer">
+        <div class="footer-col">
+            <h4>Angkringan kito</h4>
+            <p>Tempat sederhana, rasa luar biasa. "Hangatnya kebersamaan, semangat sederhana datang di Angkringan Kito." Di sini, setiap suapan punya cerita. Angkringan Kito —tempat di mana rasa dan nostalgia bertemu!</p>
+        </div>
+        
+        <div class="footer-col">
+            <h4>Contact Us</h4>
+            <p class="contact-info">
+                Jl. K.H. Kasan Menggala, RT.04/RW.01, Dusun Karanglo, Kec. Jaten, Kabupaten Karawang, Jawa Barat 33298
+            </p>
+            <p>✉️ angkringankito@gmail.com</p>
+        </div>
+        
+        <div class="footer-col" style="text-align: right;">
+            <div class="social-media">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <div class="operational-hours">
+                <p>⏰ 08.00 - 2.00 WIB (Setiap Hari)</p>
+            </div>
+            <a href="#" class="whatsapp-button">
+                <i class="fab fa-whatsapp"></i> Chat via Whatsapp
+            </a>
+        </div>
+    </footer>
+
+</body>
+</html>
